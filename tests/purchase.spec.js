@@ -5,7 +5,7 @@ const { CartPage } = require('./pages/CartPage');
 
 const testData = require('./fixtures/testData.json');
 
-test.only('E2E Clean Structured Flow @smoke', async ({ page }) => {
+test('E2E Clean Structured Flow @smoke', async ({ page }) => {
 
 
 const login = new LoginPage(page);
