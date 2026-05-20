@@ -1,0 +1,12 @@
+{
+  "username": "pavanol",
+  "password": "test@123",
+  "order": {
+    "name": "Vinay",
+    "country": "India",
+    "city": "Bangalore",
+    "card": "123456789",
+    "month": "05",
+    "year": "2026"
+  }
+}
